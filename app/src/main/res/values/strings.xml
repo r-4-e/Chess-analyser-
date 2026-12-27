@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">Move Verdict</string>
+    <string name="app_subtitle">Chess Analysis</string>
+
+    <!-- Actions & Controls -->
+    <string name="action_first_move">First move</string>
+    <string name="action_prev_move">Previous move</string>
+    <string name="action_next_move">Next move</string>
+    <string name="action_last_move">Last move</string>
+    <string name="action_flip_board">Flip board</string>
+    <string name="action_toggle_theme">Toggle dark mode</string>
+    <string name="action_board_style">Board style</string>
+    <string name="action_analyze_game">Analyze game</string>
+    <string name="action_try_sample">Try Opera Game</string>
+    <string name="action_new_board">New board</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_copy_pgn">Copy PGN</string>
+    <string name="action_copy_fen">Copy FEN</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_auto_play">Auto play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_verdict_legend">Verdict icons</string>
+    <string name="action_close">Close</string>
+
+    <!-- Tabs -->
+    <string name="tab_moves">Moves</string>
+    <string name="tab_summary">Summary</string>
+    <string name="tab_pgn">PGN</string>
+
+    <!-- Verdict labels -->
+    <string name="verdict_brilliant">Brilliant</string>
+    <string name="verdict_great">Great</string>
+    <string name="verdict_best">Best</string>
+    <string name="verdict_excellent">Excellent</string>
+    <string name="verdict_good">Good</string>
+    <string name="verdict_book">Book</string>
+    <string name="verdict_inaccuracy">Inaccuracy</string>
+    <string name="verdict_mistake">Mistake</string>
+    <string name="verdict_miss">Miss</string>
+    <string name="verdict_blunder">Blunder</string>
+
+    <!-- Verdict descriptions -->
+    <string name="verdict_desc_brilliant">A strong piece sacrifice that keeps the advantage.</string>
+    <string name="verdict_desc_great">The only move that significantly preserves the position.</string>
+    <string name="verdict_desc_best">The engine\'s top choice in this position.</string>
+    <string name="verdict_desc_excellent">Nearly as strong as the engine\'s top move.</string>
+    <string name="verdict_desc_good">A solid move with only a small evaluation dip.</string>
+    <string name="verdict_desc_book">A known opening theory move.</string>
+    <string name="verdict_desc_inaccuracy">Slightly inaccurate — a better option was available.</string>
+    <string name="verdict_desc_mistake">A clear error that worsens the position.</string>
+    <string name="verdict_desc_miss">Missed a chance to punish the opponent\'s last error.</string>
+    <string name="verdict_desc_blunder">A serious mistake that swings the evaluation.</string>
+
+    <!-- Status & Labels -->
+    <string name="prompt_initial">Play a move on the board or load a PGN game.</string>
+    <string name="pgn_placeholder">Paste a PGN or move list here (e.g. 1. e4 e5 2. Nf3 Nc6)</string>
+    <string name="pgn_error_invalid">Could not read that PGN. Paste a full PGN or moves like: 1. e4 e5 2. Nf3</string>
+    <string name="status_starting_analysis">Starting analysis…</string>
+    <string name="status_analyzed_progress">Analyzed %1$d of %2$d</string>
+    <string name="status_analysis_complete">Analysis complete (%1$d moves)</string>
+    <string name="status_copied_pgn">PGN copied to clipboard</string>
+    <string name="status_copied_fen">FEN copied to clipboard</string>
+    <string name="status_checkmate">Checkmate!</string>
+    <string name="status_stalemate">Stalemate — Draw</string>
+    <string name="status_draw">Draw</string>
+    <string name="status_check">Check</string>
+    <string name="label_white">White</string>
+    <string name="label_black">Black</string>
+    <string name="label_accuracy">Accuracy</string>
+    <string name="label_accuracy_estimate">Accuracy (estimate)</string>
+    <string name="label_promotion_title">Promote pawn</string>
+    <string name="label_board_walnut">Walnut</string>
+    <string name="label_board_emerald">Emerald</string>
+    <string name="label_empty_moves">No moves yet</string>
+    <string name="label_empty_moves_hint">Tap pieces on the board, paste a PGN, or try the Opera Game.</string>
+    <string name="label_legend_title">Move Verdict Icons</string>
+    <string name="label_legend_hint">Tap any verdict row in Summary to jump to the next move with that rating.</string>
+    <string name="label_sample_opera">Opera Game (1858)</string>
+    <string name="label_sample_scholars">Scholar\'s Mate</string>
+    <string name="label_sample_immortal">Immortal Game (1851)</string>
+    <string name="label_samples_header">Classic games</string>
+    <string name="cd_eval_bar">Evaluation bar showing advantage for White or Black</string>
+    <string name="cd_piece">Chess piece %1$s on %2$s</string>
+    <string name="cd_empty_square">Empty square %1$s</string>
+</resources>

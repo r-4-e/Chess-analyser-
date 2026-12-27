@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.72"
+        android:scaleY="0.72">
+        <!-- Walnut crown base -->
+        <path
+            android:fillColor="#D9B07A"
+            android:pathData="M26,74 L82,74 A3.5,3.5 0 0 1 85.5,77.5 L85.5,80.5 A3.5,3.5 0 0 1 82,84 L26,84 A3.5,3.5 0 0 1 22.5,80.5 L22.5,77.5 A3.5,3.5 0 0 1 26,74 Z" />
+        <!-- Ivory crown body -->
+        <path
+            android:fillColor="#F7F3EA"
+            android:pathData="M28,70 L22,40 L39,52 L54,30 L69,52 L86,40 L80,70 Z" />
+        <!-- Crown finial orbs -->
+        <path
+            android:fillColor="#F7F3EA"
+            android:pathData="M54,23 A4.5,4.5 0 1 1 53.99,23 Z" />
+        <path
+            android:fillColor="#F7F3EA"
+            android:pathData="M21,34 A4,4 0 1 1 20.99,34 Z" />
+        <path
+            android:fillColor="#F7F3EA"
+            android:pathData="M87,34 A4,4 0 1 1 86.99,34 Z" />
+        <!-- Brilliant teal circular badge with double exclamation -->
+        <path
+            android:fillColor="#17251F"
+            android:pathData="M80,14 A14.5,14.5 0 1 1 79.99,14 Z" />
+        <path
+            android:fillColor="#00B3B8"
+            android:pathData="M80,16.2 A12.3,12.3 0 1 1 79.99,16.2 Z" />
+        <!-- Left ! -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M75.4,21.5 h3.2 v10.5 h-3.2 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M77,33.6 A1.8,1.8 0 1 1 76.99,33.6 Z" />
+        <!-- Right ! -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M81.4,21.5 h3.2 v10.5 h-3.2 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M83,33.6 A1.8,1.8 0 1 1 82.99,33.6 Z" />
+    </group>
+</vector>

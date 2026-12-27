@@ -1,0 +1,6 @@
+{
+  "name": "Move Verdict",
+  "description": "Chess game analyzer with move verdict icons, evaluation bar, best-move highlights, and accuracy summary",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
